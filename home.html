@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<title>Home | Mc Howard M. Canoy</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Instrument+Sans:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="home.css">
+</head>
+<body class="min-h-screen flex flex-col">
+<header class="border-b" style="border-color:var(--line)">
+  <div class="max-w-5xl mx-auto px-6 py-4 flex flex-wrap items-center justify-between gap-3">
+    <a href="home.html" class="brand text-xl font-bold">Mc Howard M. Canoy</a>
+    <nav class="flex flex-wrap gap-1 text-sm" aria-label="Main"><a href="home.html" class="nav-link active" aria-current="page">Home</a><a href="about.html" class="nav-link">About</a><a href="skills.html" class="nav-link">Skills</a><a href="contact.html" class="nav-link">Contact</a></nav>
+  </div>
+</header>
+<main class="flex-1 max-w-5xl w-full mx-auto px-6 py-12 md:py-16">
+<section class="grid md:grid-cols-5 gap-10 items-center hero-in">
+  <div class="md:col-span-3 order-2 md:order-1">
+    <p class="muted mb-3">Hi, Mc Howard M. Canoy.</p>
+    <h1 class="text-4xl md:text-6xl font-bold leading-tight">My portfolio.</h1>
+    <p class="muted mt-5 max-w-xl">I'm an IT student who enjoys learning about technology and exploring new things in programming. I'm still learning and improving my skills, and I look forward to creating projects that can help people in their everyday lives</p>
+    <div class="mt-8 flex flex-wrap gap-3">
+      <a href="skills.html" class="btn btn-primary">See my skills</a>
+      <a href="contact.html" class="btn btn-ghost">Contact me</a>
+    </div>
+  </div>
+  <div class="md:col-span-2 order-1 md:order-2 max-w-xs w-full mx-auto">
+    <div class="portrait"><img src="profile.png" alt="Portrait of the site owner"></div>
+  </div>
+</section>
+<section class="mt-16 grid sm:grid-cols-2 gap-4">
+  <a href="about.html" class="surface p-5 block hover:border-slate-400"><h3 class="font-bold">About</h3><p class="muted text-sm mt-1">My story, education and experience.</p></a>
+  <a href="skills.html" class="surface p-5 block hover:border-slate-400"><h3 class="font-bold">Skills</h3><p class="muted text-sm mt-1">My strengths and how I work.</p></a>
+</section>
+</main>
+<footer class="border-t" style="border-color:var(--line)">
+  <div class="max-w-5xl mx-auto px-6 py-6 text-sm muted flex flex-wrap justify-between gap-2">
+    <span>&copy; 2026 Mc Howard M. Canoy. All rights reserved.</span><a href="contact.html" class="hover:underline">Get in touch</a>
+  </div>
+</footer>
+</body>
+</html>
